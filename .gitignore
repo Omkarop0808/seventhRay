@@ -1,0 +1,28 @@
+# Ignore Node Modules and Next.js build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Ignore Java/Maven build output
+backend/target/
+backend/.mvn/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.iml
+
+# Ignore environment variables
+.env
+.env.local
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Docker volumes if any are accidentally mounted locally
+database/data/
+
+# Ignore private/sensitive assignment files
+practical_implementation.md
+script.md
+.gemini/
